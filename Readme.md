@@ -1,8 +1,8 @@
 # StudyFlow
 
-Assignment & Lab Tracker
+Assignment & Lab 
 
-Damnn
+
 
 ## Description
 
